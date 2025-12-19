@@ -1,0 +1,6 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+*.log
